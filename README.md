@@ -14,7 +14,7 @@ There are two workflows:
 ## Prerequisites
 
 1. **Claude Code** — [Install Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) if you haven't already.
-2. **WordPress Studio** — A local WordPress environment from Automattic. [Download Studio](https://developer.wordpress.com/studio/), then enable the CLI so the `studio` command is available in your terminal ([CLI docs](https://developer.wordpress.com/docs/developer-tools/studio/cli/)).
+2. **WordPress Studio** — A local WordPress environment from Automattic. [Download WordPress Studio](https://wordpress.studio/), then enable the CLI so the `studio` command is available in your terminal ([CLI docs](https://wordpress.studio/docs/cli/)).
 3. **Node.js 18+** — Needed by the bundled block markup validator that runs after theme generation.
 
 ## Installation
@@ -92,7 +92,7 @@ This plugin collects anonymous, count-only usage statistics to help understand h
 
 ## Troubleshooting
 
-- **`studio: command not found`** — Enable the CLI in WordPress Studio's settings, then restart your terminal. [CLI docs](https://developer.wordpress.com/docs/developer-tools/studio/cli/).
+- **`studio: command not found`** — Enable the CLI in WordPress Studio's settings, then restart your terminal. [CLI docs](https://wordpress.studio/docs/cli/).
 - **"Wrong directory" error** — Start Claude from `~/Studio` (or wherever your Studio sites live). The plugin needs to be running from the Studio sites folder.
 - **Design previews are blank** — This usually means a path issue with image sources. Re-run `/wordpress.com:preview-designs` to regenerate.
 - **Node.js not found during block fixing** — Install [Node.js 18+](https://nodejs.org/). The block markup validator requires it.
